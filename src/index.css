@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+body {
+    background-color: #faf7f7;
+    color: #000;
+}
+
+.coins-search {
+    width: min(720px, 100%);
+    display: block;
+    margin: 12px 0 14px;
+    padding: 10px 12px;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #111827;
+    outline: none;
+}
+
+.coins-search::placeholder {
+    color: #6b7280;
+}
+
+.coins-search:focus {
+    border-color: #cbd5e1;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.coins-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.coins-table thead th {
+    text-align: left;
+    font-weight: 700;
+    font-size: 14px;
+    color: #111827;
+    background: #f8fafc;
+    border-bottom: 1px solid #eaeaea;
+    padding: 12px 14px;
+}
+
+.coins-table tbody td {
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #111827;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+}
+
+.coins-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Filas (ya vienen con className="coin-card" en Coin.tsx) */
+.coins-table tbody tr.coin-card {
+    background: #ffffff;
+    transition: background-color 120ms ease, transform 120ms ease;
+}
+
+.coins-table tbody tr.coin-card:hover {
+    background: #f9fafb;
+}
+
+.coins-table tbody tr.coin-card:active {
+    background: #f3f4f6;
+}
+
+.coin-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.coin-symbol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #3730a3;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.coin-text .coin-name {
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.coin-text .coin-code {
+    margin-top: 2px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.coin-card button {
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    color: #111827;
+    font-weight: 600;
+}
+
+.coin-card button:hover {
+    background: #f9fafb;
+}
+
+.coin-card button:active {
+    background: #f3f4f6;
+}
+
+.coin-card button:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
